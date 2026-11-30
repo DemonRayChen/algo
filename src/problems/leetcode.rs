@@ -4,6 +4,7 @@ pub mod s0232_implement_queue_using_stacks;
 pub mod s0373_find_k_pairs_with_smallest_sums;
 pub mod s0448_find_all_numbers_disappeared_in_the_array;
 pub mod s0485_max_consecutive_ones;
+pub mod s0520_detect_capital;
 pub mod s0636_exclusive_time_of_functions;
 pub mod s0645_set_mismatch;
 pub mod s0739_daily_temperatures;

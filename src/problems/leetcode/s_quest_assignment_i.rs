@@ -35,7 +35,7 @@ impl Solution {
             }
         }
         for i in (max_idx + 1)..arr.len() {
-            if (arr[i] >= arr[i - 1]) {
+            if arr[i] >= arr[i - 1] {
                 return false;
             }
         }

@@ -6,7 +6,7 @@
 pub struct Solution;
 
 impl Solution {
-    pub fn build_array(target: Vec<i32>, n: i32) -> Vec<String> {
+    pub fn build_array(target: Vec<i32>, _n: i32) -> Vec<String> {
         // A: 时间 O(n k) ~ O(n^2) 空间O(1)
         //let len = target.len();
         //let end_num = target[len - 1];

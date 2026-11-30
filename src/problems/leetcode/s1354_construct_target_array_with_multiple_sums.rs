@@ -38,7 +38,7 @@ impl Solution {
 
             // 这里是把 当前最大值, 降低到使用 其他元素的总和作为加数之前的状态
             let prev = max % rest;
-            sum = rest + prev; // 新的最大值
+            sum = rest + prev; // 新的最大
             heap.pop();
             heap.push(prev);
         }

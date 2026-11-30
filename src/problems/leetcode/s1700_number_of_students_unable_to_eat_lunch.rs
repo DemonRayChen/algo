@@ -3,7 +3,7 @@
 //! 难度: Easy ｜ 标签: Array Stack Queue Simulation
 //! 归属: Quest · Queue - Q1 | Date: 2026-11-25
 
-use std::{collections::VecDeque, ffi::FromBytesUntilNulError, fmt::FromFn};
+// use std::{collections::VecDeque, ffi::FromBytesUntilNulError, fmt::FromFn};
 
 pub struct Solution;
 
@@ -68,6 +68,7 @@ impl Solution {
             if count[s as usize] == 0 {
                 return count[0] + count[1];
             }
+
             count[s as usize] -= 1;
         }
         0
