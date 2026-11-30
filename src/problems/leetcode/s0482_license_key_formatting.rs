@@ -1,5 +1,5 @@
 //! # 0482. License Key Formatting
-//! 来源: LeetCode | 链接:
+//! 来源: LeetCode | 链接: https://leetcode.com/problems/license-key-formatting/description/
 //! 难度: Easy ｜ 标签: String Principal
 //! 归属: Quest · String - Q2 | Date: 2026-11-30
 
