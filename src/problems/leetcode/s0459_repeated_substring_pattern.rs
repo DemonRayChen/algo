@@ -1,6 +1,6 @@
 //! # 0459. Repeated Substring Pattern
 //! 来源: LeetCode | 链接: https://leetcode.com/problems/repeated-substring-pattern/description/
-//! 难度: Medium ｜ 标签: String, String Matching, Z Algorithm, Knuth-Morris-Pratt Algorithm
+//! 难度: Easy ｜ 标签: String, String Matching, Z Algorithm, Knuth-Morris-Pratt Algorithm
 //! 归属: Quest · String Matching - Q1 | Date: 2026-12-01
 
 pub struct Solution;
