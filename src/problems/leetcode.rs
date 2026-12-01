@@ -3,6 +3,7 @@ pub mod s0150_evaluate_reverse_polish_notation;
 pub mod s0232_implement_queue_using_stacks;
 pub mod s0373_find_k_pairs_with_smallest_sums;
 pub mod s0448_find_all_numbers_disappeared_in_the_array;
+pub mod s0459_repeated_substring_pattern;
 pub mod s0482_license_key_formatting;
 pub mod s0485_max_consecutive_ones;
 pub mod s0520_detect_capital;
