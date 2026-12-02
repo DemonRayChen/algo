@@ -12,8 +12,8 @@ impl Solution {
             while let Some(&top) = stack.last() {
                 if top > s_chars[i] {
                     let mut exist_tail = false;
-                    for j in i + 1..s_chars.len() {
-                        if top == s_chars[j] {
+                    for &item in &s_chars[i + 1..] {
+                        if top == item {
                             exist_tail = true;
                             break;
                         }

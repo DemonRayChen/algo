@@ -51,11 +51,11 @@ mod tests {
 
     #[test]
     fn test1() {
-        assert_eq!(Solution::is_possible(vec![9, 3, 5]), true);
+        assert!(Solution::is_possible(vec![9, 3, 5]));
     }
 
     #[test]
     fn test2() {
-        assert_eq!(Solution::is_possible(vec![1, 1, 1, 2]), false);
+        assert!(!Solution::is_possible(vec![1, 1, 1, 2]));
     }
 }

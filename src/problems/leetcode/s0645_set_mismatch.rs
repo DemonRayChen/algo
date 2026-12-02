@@ -20,8 +20,8 @@ impl Solution {
         }
 
         let mut missing = 0;
-        for i in 1..n {
-            if !flags[i] {
+        for (i, item) in flags[1..].iter().enumerate() {
+            if !item {
                 missing = i as i32;
             }
         }

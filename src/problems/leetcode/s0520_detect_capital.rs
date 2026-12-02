@@ -32,11 +32,11 @@ mod tests {
 
     #[test]
     fn test1() {
-        assert_eq!(Solution::detect_capital_use("USA".to_string()), true);
+        assert!(Solution::detect_capital_use("USA".to_string()));
     }
 
     #[test]
     fn test2() {
-        assert_eq!(Solution::detect_capital_use("FlaG".to_string()), false);
+        assert!(!Solution::detect_capital_use("FlaG".to_string()));
     }
 }

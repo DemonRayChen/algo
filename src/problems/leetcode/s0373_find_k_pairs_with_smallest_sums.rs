@@ -19,8 +19,9 @@ impl Solution {
         let mut heap = BinaryHeap::new();
         let mut result = Vec::new();
 
-        for i in 0..nums1.len().min(k) {
-            heap.push(Reverse((nums1[i] + nums2[0], i, 0usize)));
+        let limit = nums1.len().min(k);
+        for (i, &num) in nums1.iter().enumerate().take(limit) {
+            heap.push(Reverse((num + nums2[0], i, 0usize)));
         }
         while result.len() < k {
             let Some(Reverse((_, i, j))) = heap.pop() else {

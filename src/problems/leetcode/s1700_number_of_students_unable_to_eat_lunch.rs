@@ -59,7 +59,7 @@ impl Solution {
         // queue.len() as i32
 
         // 计算版
-        let mut count = vec![0; 2];
+        let mut count = [0; 2];
         for &s in &students {
             count[s as usize] += 1;
         }
