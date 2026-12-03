@@ -2,6 +2,7 @@ pub mod s0083_remove_duplicates_from_sorted_list;
 pub mod s0084_largest_rectangle_in_histogram;
 pub mod s0150_evaluate_reverse_polish_notation;
 pub mod s0232_implement_queue_using_stacks;
+pub mod s0328_odd_even_linked_list;
 pub mod s0373_find_k_pairs_with_smallest_sums;
 pub mod s0448_find_all_numbers_disappeared_in_the_array;
 pub mod s0459_repeated_substring_pattern;
