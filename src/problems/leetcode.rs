@@ -20,6 +20,8 @@ pub mod s1365_how_many_nums_are_smaller_than_the_current_num;
 pub mod s1441_build_an_array_with_stack_operations;
 pub mod s1470_shuffle_the_array;
 pub mod s1475_final_prices_with_a_special_discount_in_a_shop;
+pub mod s1507_reformat_date;
+pub mod s1668_maximum_repeating_substring;
 pub mod s1700_number_of_students_unable_to_eat_lunch;
 pub mod s1705_maximum_number_of_eaten_apples;
 pub mod s1929_get_concatenation_of_arrays;
