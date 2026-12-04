@@ -1,7 +1,7 @@
 //! # 1732. Find the Highest Altitude
 //! 来源: LeetCode | 链接: https://leetcode.com/problems/find-the-highest-altitude/description/
 //! 难度: Easy ｜ 标签: Array, Prefix Sum
-//! 归属: Quest · Array - Q3 | Date: 2026-12-04
+//! 归属: Quest · Array - Q1 | Date: 2026-12-04
 
 pub struct Solution;
 

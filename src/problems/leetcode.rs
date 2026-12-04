@@ -27,6 +27,8 @@ pub mod s1441_build_an_array_with_stack_operations;
 pub mod s1470_shuffle_the_array;
 pub mod s1475_final_prices_with_a_special_discount_in_a_shop;
 pub mod s1507_reformat_date;
+pub mod s1590_make_sum_divisible_by_p;
+pub mod s1664_ways_to_make_a_fair_array;
 pub mod s1668_maximum_repeating_substring;
 pub mod s1700_number_of_students_unable_to_eat_lunch;
 pub mod s1705_maximum_number_of_eaten_apples;
