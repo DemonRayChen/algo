@@ -1,6 +1,7 @@
 pub mod s0001_two_sum;
 pub mod s0083_remove_duplicates_from_sorted_list;
 pub mod s0084_largest_rectangle_in_histogram;
+pub mod s0138_copy_list_with_random_pointer;
 pub mod s0150_evaluate_reverse_polish_notation;
 pub mod s0206_reverse_linked_list;
 pub mod s0232_implement_queue_using_stacks;
