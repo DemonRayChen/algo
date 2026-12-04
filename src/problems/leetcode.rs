@@ -30,6 +30,7 @@ pub mod s1507_reformat_date;
 pub mod s1668_maximum_repeating_substring;
 pub mod s1700_number_of_students_unable_to_eat_lunch;
 pub mod s1705_maximum_number_of_eaten_apples;
+pub mod s1732_find_the_highest_altitude;
 pub mod s1929_get_concatenation_of_arrays;
 pub mod s2073_time_need_to_buy_tickets;
 pub mod s_quest_assignment_i;
