@@ -1,3 +1,4 @@
+pub mod s0001_two_sum;
 pub mod s0083_remove_duplicates_from_sorted_list;
 pub mod s0084_largest_rectangle_in_histogram;
 pub mod s0150_evaluate_reverse_polish_notation;
