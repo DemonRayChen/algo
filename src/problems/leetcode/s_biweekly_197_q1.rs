@@ -1,5 +1,3 @@
-use core::num;
-
 pub struct Solution;
 
 impl Solution {
@@ -34,51 +32,42 @@ impl Solution {
                 .map(|x| (x as u8 - b'a') as usize)
                 .map(|x| (x + 26 - k) % 26)
                 .map(|x| (b'a' + x as u8) as char)
-                .into_iter()
                 .collect::<String>()
         }
 
         let s_arr: Vec<&str> = s.split(" ").collect();
-        let mut cnt = 0;
-        for &s in &s_arr {
-            if cnt > 0 {
+        for (i, &s) in s_arr.iter().enumerate() {
+            if i > 0 {
                 ans += " ";
             }
             ans += &resolve(s);
-            cnt += 1;
         }
         ans
     }
 
     pub fn rearrange_array(nums: Vec<i32>, k: i64) -> Vec<i32> {
+        let n = nums.len();
         let mut nums = nums;
         nums.sort();
 
-        let mut flag = false;
         let mut prefix_sum = 0;
-        for i in 0..nums.len() {
+        for i in 0..n {
             prefix_sum += nums[i] as i64;
             if prefix_sum == k {
-                if i < nums.len() - 1 {
-                    let mut f = false;
-                    for j in i + 1..nums.len() {
-                        if nums[i] != nums[j] {
-                            nums.swap(i, j);
-                            f = true;
-                        }
-                    }
-                    if f {
-                        break;
-                    }
+                if i == n - 1 || nums[n - 1] == nums[0] {
+                    return vec![];
                 }
-                flag = true;
+                if nums[i] == nums[n - 1] {
+                    nums.swap(0, i);
+                }
+                nums.swap(i, n - 1);
                 break;
             }
             if prefix_sum > k {
                 break;
             }
         }
-        if flag { vec![] } else { nums }
+        nums
     }
 }
 

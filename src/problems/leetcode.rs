@@ -23,6 +23,7 @@ pub mod s0796_rotate_string;
 pub mod s0831_masking_personal_information;
 pub mod s1019_next_greater_node_in_linked_list;
 pub mod s1046_last_stone_weight;
+pub mod s1200_minimum_absolute_difference;
 pub mod s1354_construct_target_array_with_multiple_sums;
 pub mod s1365_how_many_nums_are_smaller_than_the_current_num;
 pub mod s1441_build_an_array_with_stack_operations;
