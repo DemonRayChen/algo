@@ -1,5 +1,6 @@
 pub mod s0001_two_sum;
 pub mod s0041_first_missing_positive;
+pub mod s0056_merge_intervals;
 pub mod s0083_remove_duplicates_from_sorted_list;
 pub mod s0084_largest_rectangle_in_histogram;
 pub mod s0138_copy_list_with_random_pointer;
@@ -36,6 +37,7 @@ pub mod s1668_maximum_repeating_substring;
 pub mod s1700_number_of_students_unable_to_eat_lunch;
 pub mod s1705_maximum_number_of_eaten_apples;
 pub mod s1732_find_the_highest_altitude;
+pub mod s1887_reduction_operations_to_make_the_array_elements_equal;
 pub mod s1929_get_concatenation_of_arrays;
 pub mod s2073_time_need_to_buy_tickets;
 pub mod s2672_continuous_subarrays;
