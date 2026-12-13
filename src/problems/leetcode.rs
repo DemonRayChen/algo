@@ -51,3 +51,4 @@ pub mod s2672_continuous_subarrays;
 pub mod s_biweekly_197_q1;
 pub mod s_quest_assignment_i;
 pub mod s_quest_assignment_ii;
+pub mod s_weekly_532;
