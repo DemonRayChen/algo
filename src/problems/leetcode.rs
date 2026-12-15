@@ -1,4 +1,5 @@
 pub mod s0001_two_sum;
+pub mod s0016_3sum_closest;
 pub mod s0023_merge_k_sorted_lists;
 pub mod s0033_search_in_rotate_sorted_array;
 pub mod s0041_first_missing_positive;
@@ -18,6 +19,7 @@ pub mod s0373_find_k_pairs_with_smallest_sums;
 pub mod s0436_find_right_interval;
 pub mod s0448_find_all_numbers_disappeared_in_the_array;
 pub mod s0459_repeated_substring_pattern;
+pub mod s0481_magical_string;
 pub mod s0482_license_key_formatting;
 pub mod s0485_max_consecutive_ones;
 pub mod s0493_reverse_pairs;
