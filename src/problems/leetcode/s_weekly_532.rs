@@ -1,6 +1,3 @@
-use core::num;
-use std::{collections::HashMap, hash::Hash};
-
 #[derive(PartialEq, Eq, Clone, Debug)]
 pub struct ListNode {
     pub val: i32,
@@ -64,7 +61,7 @@ impl Solution {
 }
 
 fn main() {
-    let res = Solution::count_pairs(vec![13, 23, 5, 31], 2);
+    let _res = Solution::count_pairs(vec![13, 23, 5, 31], 2);
 }
 
 #[cfg(test)]
