@@ -11,6 +11,7 @@ pub mod s0084_largest_rectangle_in_histogram;
 pub mod s0088_merge_sorted_array;
 pub mod s0093_restore_ip_address;
 pub mod s0106_construct_binary_tree_from_inorder_and_postorder_traversal;
+pub mod s0128_longest_consecutive_sequence;
 pub mod s0138_copy_list_with_random_pointer;
 pub mod s0143_reorder_list;
 pub mod s0147_insertion_sort_list;
