@@ -1,7 +1,7 @@
 //! # 0128. Longest Consecutive Sequence
 //! 来源: LeetCode | 链接: https://leetcode.com/problems/longest-consecutive-sequence/description/
 //! 难度: Medium ｜ 标签: Array, HashTable, Union-Find
-//! 归属: Quest · Recursion Quiz2 - Q2 | Date: 2026-12-22
+//! 归属: Quest · Union-Find - Q1 | Date: 2026-12-22
 
 pub struct Solution;
 
