@@ -1,7 +1,7 @@
 //! # 0797. All Paths From Source to Target
 //! 来源: LeetCode | 链接: https://leetcode.com/problems/all-paths-from-source-to-target/description/
 //! 难度: Medium ｜ 标签: recursion
-//! 归属: Quest · Recursion Quiz2 - Q2 | Date: 2026-12-22
+//! 归属: Quest · DFS - Q2 | Date: 2026-12-25
 
 pub struct Solution;
 
