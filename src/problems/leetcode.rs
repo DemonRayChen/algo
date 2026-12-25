@@ -73,6 +73,7 @@ pub mod s1705_maximum_number_of_eaten_apples;
 pub mod s1732_find_the_highest_altitude;
 pub mod s1887_reduction_operations_to_make_the_array_elements_equal;
 pub mod s1929_get_concatenation_of_arrays;
+pub mod s1971_find_if_path_exists_in_graph;
 pub mod s2065_maximum_path_quality_of_a_graph;
 pub mod s2073_time_need_to_buy_tickets;
 pub mod s2076_process_restricted_friend_requests;
