@@ -1,7 +1,7 @@
 //! # 2685. Count the Number of Complete Components
 //! 来源: LeetCode | 链接: https://leetcode.com/problems/count-the-number-of-complete-components/description/
 //! 难度: Medium ｜ 标签: DFS
-//! 归属: Quest · DFS - Q4 | Date: 2026-12-28
+//! 归属: Quest · DFS - Q5 | Date: 2026-12-28
 
 use std::collections::{HashMap, HashSet};
 
