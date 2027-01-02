@@ -47,6 +47,7 @@ pub mod s0796_rotate_string;
 pub mod s0797_all_paths_from_source_to_target;
 pub mod s0815_bus_route;
 pub mod s0831_masking_personal_information;
+pub mod s0841_keys_and_rooms;
 pub mod s0852_peak_index_in_a_mountain_array;
 pub mod s0912_sort_an_array;
 pub mod s0932_beautiful_array;
